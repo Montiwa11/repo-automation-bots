@@ -19,7 +19,7 @@
   "dependencies": {
     "@octokit/rest": "^19.0.7",
     "@octokit/types": "^9.0.0",
-    "minimatch": "^5.1.0"
+    "minimatch": "^10.2.2"
   },
   "devDependencies": {
     "@types/chai": "^4.3.3",
